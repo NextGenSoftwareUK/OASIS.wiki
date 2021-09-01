@@ -1,0 +1,2 @@
+Each provider must contain a main class that inherits from OASISStorageBase and implements the IOASISStorage, IOASISNET interfaces.
+The implementation of these interfaces is to write simple CRUD operations for types (models / classes) that are inherited from IAvatar or IHolon, by the data provider (SQL / NoSQL / Some other storage).
