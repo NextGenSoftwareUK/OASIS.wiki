@@ -7,4 +7,4 @@ When you need to deploy the OASIS API please make sure you follow these steps:
 5. Publish to [Staging](https://staging.api.oasisplatform.world). Check it works.
 6. If works in staging, publish to [LIVE](https://api.oasisplatform.world).
 7. Verify [LIVE](https://api.oasisplatform.world) is working.
-8. Update [Postman file](https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK/blob/master/NextGenSoftware.OASIS.API.ONODE.WebUI.HTML/wwwroot/postman/OASIS_API.postman_collection.json) and push file to [Staging ](https://staging.oasisplatform.world)and [LIVE](https://oasisplatform.world)HTML sites. 🙂
+8. Update [Postman file](https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK/blob/master/NextGenSoftware.OASIS.API.ONODE.WebUI.HTML/wwwroot/postman/OASIS_API.postman_collection.json) and push file to [Staging ](https://staging.oasisplatform.world)and [LIVE](https://oasisplatform.world) HTML sites. 🙂
