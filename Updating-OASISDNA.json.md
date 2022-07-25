@@ -1,6 +1,5 @@
-Whenever you need to update the OASISDNA.json file, you currently need to remember to update it in 3 places:
+Whenever you need to update the OASISDNA.json file, you currently need to remember to update it in 2 places:
 
-* [NextGenSoftware.OASIS.API.DNA](https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK/blob/master/NextGenSoftware.OASIS.API.DNA/OASIS_DNA.json)
 * [NextGenSoftware.OASIS.API.ONODE.WebAPI](https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK/blob/master/NextGenSoftware.OASIS.API.ONODE.WebAPI/OASIS_DNA.json)
 * [NextGenSoftware.OASIS.STAR](https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK/blob/master/NextGenSoftware.OASIS.STAR/DNA/OASIS_DNA.json)
 
