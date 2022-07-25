@@ -7,6 +7,9 @@ For the very beginning, before completing the task, please read the [Gitflow](ht
 * Also make sure you keep your tasks up to date in [height.app](https://height.app/invite/7kagBj6LW6mRWP).
 * Post your daily stand up to your teams discord channel (either [OASIS Web UI Dev](https://discord.gg/GKnr9rSQCp), [Our World Dev](https://discord.gg/Va4nAtx6ee), [One World Dev](https://discord.gg/p7PJNvFaSs) or [OASIS Backend Services Dev](https://discord.gg/RqCYxgcJV2)) on the [Our World Tribe Server](https://discord.gg/q9gMKU6) in the format:
 
-"Yesterday I worked on X, today I am working on Y, no impediments (unless there are then please list them)". 
+  "Yesterday I worked on X, today I am working on Y, no impediments (unless there are then please list them)". 
 
-This is part of the SCRUM Agile methodology we follow here at NextGen Software, which is tried and tested to help teams and projects run more smoothly, stay on track, enable better communication & co-ordination and are easier to manage. This way we have total transparency and everyone knows what everyone else is working on so we work more efficiently as a team and work isn't re-done unnecessarily. It also helps with communication and prevents any mis-understandings, etc. It also means you are not left alone struggling on an issue and your team can then help... ;-) Thank you.
+  This is part of the SCRUM Agile methodology we follow here at NextGen Software, which is tried and tested to help teams and projects run more smoothly, 
+  stay on track, enable better communication & co-ordination and are easier to manage. This way we have total transparency and everyone knows what 
+  everyone else is working on so we work more efficiently as a team and work isn't re-done unnecessarily. It also helps with communication and prevents 
+  any mis-understandings, etc. It also means you are not left alone struggling on an issue and your team can then help... ;-) Thank you.
