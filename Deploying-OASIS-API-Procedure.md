@@ -1,7 +1,7 @@
 When you need to deploy the OASIS API please make sure you follow these steps:
 
 1. Update the version in [Startup.cs](https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK/blob/master/NextGenSoftware.OASIS.API.ONODE.WebAPI/Startup.cs) file.
-2. Update [OASIS API RELEASE HISTORY](https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK/blob/master/NextGenSoftware.OASIS.API.ONODE.WebAPI/OASIS%20API%20RELEASE%20HISTORY.txt) file.
+2. Update [OASIS API RELEASE HISTORY](https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK/blob/master/NextGenSoftware.OASIS.API.ONODE.WebAPI/OASIS%20API%20RELEASE%20HISTORY.md) file.
 3. Update version in OASISDNA.json in [3 places](https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK/wiki/Updating-OASISDNA.json).
 4. Build in Release Mode.
 5. Publish to [Staging](https://staging.api.oasisplatform.world). Check it works.
