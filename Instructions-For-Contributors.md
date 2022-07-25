@@ -1,6 +1,8 @@
-# Executing tasks.
+# Executing Tasks.
 For the very beginning, before completing the task, please read the [Gitflow](https://www.atlassian.com/ru/git/tutorials/comparing-workflows/gitflow-workflow) instructions. In short, for each task, you need to create a new branch, from the master. 
 **IMPORTANT**: you should not make too many commits and make too few of them, you need a middle ground.
+
+# Daily Dev Procedure/Process
 
 * Please commit daily to your branch as well as pull latest and merge from master to make sure you are always up to date. This will make it easier and avoid conflicts when you merge your branch back into master once you have completed your current task.
 
