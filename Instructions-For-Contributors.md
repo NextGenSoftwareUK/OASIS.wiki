@@ -1,3 +1,4 @@
+
 # Executing Tasks.
 First, please read the [Gitflow](https://www.atlassian.com/ru/git/tutorials/comparing-workflows/gitflow-workflow) instructions. In short, for each task, you need to create a new branch, from the master, and upon completion of the work, create a Pull Request (PR). Which will then be approved and merged back into Master as long as there are no conflicts. So it is important you merge master into your branch **BEFORE** you raise a PR to make sure there will be no conflicts, thank you.
 
