@@ -10,7 +10,7 @@ Ready to be a hero?
 
 If the answer is YES, then please continue reading...
 
-# So you want to join Justice League? :)
+# So you want to join The Justice League? :)
 
 We are very happy to welcome you to The Justice League, together we can create a better world and bring peace to the Galaxy & beyond! :)
 
