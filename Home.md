@@ -14,5 +14,7 @@ If the answer is YES, then please [proceed to here](https://github.com/NextGenSo
 
 For our existing devs or for anyone interested, your best place to start is [Introduction To The OASIS API](https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK/wiki/Introduction-to-the-OASIS-API).
 
+If you wish to build a OASIS Provider then check out the [Provider Development](https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK/wiki/Provider-Development) section.
+
 **TOGETHER WE CAN CREATE A BETTER WORLD**
 
