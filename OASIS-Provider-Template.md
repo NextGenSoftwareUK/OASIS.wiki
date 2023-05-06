@@ -500,7 +500,7 @@ public class ProviderNameOASIS: OASISStorageProviderBase, IOASISNETProvider, IOA
         }
 
         #endregion
-}
+    }
 }
 
 ````
