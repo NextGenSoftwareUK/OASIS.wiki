@@ -1,13 +1,10 @@
 ````c#
-public class ProviderNameOASIS : OASISStorageProviderBase, IOASISNETProvider, IOASISBlockchainStorageProvider, IOASISSmartContractProvider, 
-
- private AvatarManager _avatarManager;
+public class ProviderNameOASIS: OASISStorageProviderBase, IOASISNETProvider, IOASISBlockchainStorageProvider, IOASISSmartContractProvider, IOASISNFTProvider, IOASISSuperStar
+    {
         private KeyManager _keyManager;
         private WalletManager _walletManager;
 
-IOASISNFTProvider, IOASISSuperStar
-    {
-        public ProviderName(params)
+        public ProviderNameOASIS(params)
         {
         
         }
