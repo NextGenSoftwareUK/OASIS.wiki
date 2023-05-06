@@ -1,7 +1,7 @@
 ````c#
 public class ProviderNameOASIS: OASISStorageProviderBase, IOASISNETProvider, IOASISBlockchainStorageProvider, IOASISSmartContractProvider, IOASISNFTProvider, IOASISSuperStar
     {
-       private AvatarManager _avatarManager;
+        private AvatarManager _avatarManager;
         private KeyManager _keyManager;
         private WalletManager _walletManager;
 
