@@ -55,22 +55,22 @@ public class ProviderNameOASIS: OASISStorageProviderBase, IOASISNETProvider, IOA
             return null;
         }
 
-        public override async Task<OASISResult<IAvatar>> LoadAvatarByProviderKeyAsync(string providerKey, int version = 0)
-        {
-            return null;
-        }
-
-        public override OASISResult<IAvatar> LoadAvatarByProviderKey(string providerKey, int version = 0)
-        {
-            return null;
-        }
-
         public override async Task<OASISResult<IAvatar>> LoadAvatarAsync(Guid id, int version = 0)
         {
             return null;
         }
 
         public override OASISResult<IAvatar> LoadAvatar(Guid id, int version = 0)
+        {
+            return null;
+        }
+
+        public override async Task<OASISResult<IAvatar>> LoadAvatarByProviderKeyAsync(string providerKey, int version = 0)
+        {
+            return null;
+        }
+
+        public override OASISResult<IAvatar> LoadAvatarByProviderKey(string providerKey, int version = 0)
         {
             return null;
         }
