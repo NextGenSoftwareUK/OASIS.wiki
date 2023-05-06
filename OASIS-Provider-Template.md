@@ -1,3 +1,4 @@
+````c#
 #region IOASISStorageProvider Implementation
 
         public override OASISResult<bool> ActivateProvider()
@@ -456,3 +457,5 @@
         }
 
         #endregion
+
+````
