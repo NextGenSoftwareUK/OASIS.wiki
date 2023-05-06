@@ -1,4 +1,50 @@
 ````c#
+public class ProviderNameOASIS : OASISStorageProviderBase, IOASISNETProvider, IOASISBlockchainStorageProvider, IOASISSmartContractProvider, 
+
+ private AvatarManager _avatarManager;
+        private KeyManager _keyManager;
+        private WalletManager _walletManager;
+
+IOASISNFTProvider, IOASISSuperStar
+    {
+        public ProviderName(params)
+        {
+        
+        }
+
+        private AvatarManager AvatarManager
+        {
+            get
+            {
+                if (_avatarManager == null)
+                    _avatarManager = new AvatarManager(this);
+                
+                return _avatarManager;
+            }
+        }
+
+        private WalletManager WalletManager
+        {
+            get
+            {
+                if (_walletManager == null)
+                    _walletManager = new WalletManager(this, AvatarManager.OASISDNA);
+
+                return _walletManager;
+            }
+        }
+
+        private KeyManager KeyManager
+        {
+            get
+            {
+                if (_keyManager == null)
+                    _keyManager = new KeyManager(this);
+
+                return _keyManager;
+            }
+        }
+
 #region IOASISStorageProvider Implementation
 
         public override OASISResult<bool> ActivateProvider()
@@ -457,5 +503,7 @@
         }
 
         #endregion
+}
+}
 
 ````
