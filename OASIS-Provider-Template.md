@@ -1,61 +1,42 @@
 ````c#
-public class ProviderNameOASIS: OASISStorageProviderBase, IOASISNETProvider, IOASISBlockchainStorageProvider, IOASISSmartContractProvider, IOASISNFTProvider, IOASISSuperStar
+using System;
+using System.Collections.Generic;
+using System.Threading.Tasks;
+using NextGenSoftware.OASIS.API.Core;
+using NextGenSoftware.OASIS.API.Core.Interfaces;
+using NextGenSoftware.OASIS.API.Core.Enums;
+using NextGenSoftware.OASIS.API.Core.Helpers;
+using NextGenSoftware.OASIS.API.Core.Interfaces.STAR;
+
+namespace NextGenSoftware.OASIS.API.Providers.ProviderNameOASIS
+{
+    public class ProviderNameOASIS : OASISStorageProviderBase, IOASISStorageProvider, IOASISNETProvider, IOASISBlockchainStorageProvider, IOASISSmartContractProvider, IOASISNFTProvider, IOASISSuperStar, IOASISLocalStorageProvider
     {
-        private AvatarManager _avatarManager;
-        private KeyManager _keyManager;
-        private WalletManager _walletManager;
-        
-        //CustomParams needed for the provider such as host, connectionstring, network, etc. These are passed in by the OASISBootLoader and are defined in the OASISDNA.json file.
-        public ProviderNameOASIS(customParams)
+        //customParams needed for the provider such as host, connectionstring, network, etc. These are passed in by the OASISBootLoader and are defined in the OASISDNA.json file.
+        //NOTE: You can pass any number (and of any type) of params as you wish, you just need to make sure they are also defined in the relevant section of the OASISDNA.json file and then passed in through the OASISBootLoader.
+        public ProviderNameOASIS(string customParams)
         {
             this.ProviderName = "ProviderNameOASIS";
             this.ProviderDescription = "ProviderName Provider";
-            this.ProviderType = new EnumValue<ProviderType>(API.Core.Enums.ProviderType.ProviderNameOASIS);
+            //this.ProviderType = new EnumValue<ProviderType>(Core.Enums.ProviderType.ProviderNameOASIS); //uncomment this line and make sure the enum is set to the correct one for your provider (you will need to add your provider to the enum list).
             this.ProviderCategory = new EnumValue<ProviderCategory>(Core.Enums.ProviderCategory.StorageAndNetwork);
         }
 
-        private AvatarManager AvatarManager
-        {
-            get
-            {
-                if (_avatarManager == null)
-                    _avatarManager = new AvatarManager(this);
-                
-                return _avatarManager;
-            }
-        }
-
-        private WalletManager WalletManager
-        {
-            get
-            {
-                if (_walletManager == null)
-                    _walletManager = new WalletManager(this, AvatarManager.OASISDNA);
-
-                return _walletManager;
-            }
-        }
-
-        private KeyManager KeyManager
-        {
-            get
-            {
-                if (_keyManager == null)
-                    _keyManager = new KeyManager(this);
-
-                return _keyManager;
-            }
-        }
-
-#region IOASISStorageProvider Implementation
+        #region IOASISStorageProvider Implementation
+        //This the bare minium set of methods a Provider needs to implement to be able to read/write to The OASIS (part of the OASISStorageProviderBase and IOASISStorageProvider interface).
 
         public override OASISResult<bool> ActivateProvider()
         {
+            //This is called anytime the provider is started by the OASISBootLoader.
+            //Here you will make connections, instantiate objects, readers, writers etc and any other setup needed.
+            //NOTE: The OASIS may activate and deactivate any provider at anytime so the ActivateProvider and DeActivateProvider may be called multiple times whereas the setup code in the constructor is done only once.
             return null;
         }
 
         public override OASISResult<bool> DeActivateProvider()
         {
+            //This is called anytime the provider is shutdown by the OASISBootLoader.
+            //Here you will close connections, datasets, readers, writers, de-allocate objects/memory etc.
             return null;
         }
 
@@ -362,6 +343,7 @@ public class ProviderNameOASIS: OASISStorageProviderBase, IOASISNETProvider, IOA
         #endregion
 
         #region IOASISNET Implementation
+        //Comment out these methods if the provider does not provide network geo-location functionality (also make sure you remove the IOASISNET from the class declaration at the top).
 
         OASISResult<IEnumerable<IPlayer>> IOASISNETProvider.GetPlayersNearMe()
         {
@@ -376,6 +358,7 @@ public class ProviderNameOASIS: OASISStorageProviderBase, IOASISNETProvider, IOA
         #endregion
 
         #region IOASISSuperStar
+        //Comment out these methods if the provider does not provide native code generation for STAR ODK Low Code Generator functionality (also make sure you remove the IOASISSuperStar from the class declaration at the top).
 
         public bool NativeCodeGenesis(ICelestialBody celestialBody)
         {
@@ -385,6 +368,7 @@ public class ProviderNameOASIS: OASISStorageProviderBase, IOASISNETProvider, IOA
         #endregion
 
         #region IOASISBlockchainStorageProvider
+        //Comment out these methods if the provider does not provide blockchain functionality (also make sure you remove the IOASISBlockchainStorageProvider from the class declaration at the top).
 
         public OASISResult<string> SendTransaction(IWalletTransaction transation)
         {
@@ -469,6 +453,7 @@ public class ProviderNameOASIS: OASISStorageProviderBase, IOASISNETProvider, IOA
         #endregion
 
         #region IOASISNFTProvider
+        //Comment out these methods if the provider does not provide any NFT functionality (also make sure you remove the IOASISNFTProvider from the class declaration at the top).
 
         public OASISResult<bool> SendNFT(IWalletTransaction transation)
         {
@@ -483,6 +468,7 @@ public class ProviderNameOASIS: OASISStorageProviderBase, IOASISNETProvider, IOA
         #endregion
 
         #region IOASISLocalStorageProvider
+        //Comment out these methods if the provider does store data locally (also make sure you remove the IOASISLocalStorageProvider from the class declaration at the top).
 
         public OASISResult<Dictionary<ProviderType, List<IProviderWallet>>> LoadProviderWalletsForAvatarById(Guid id)
         {
@@ -507,5 +493,4 @@ public class ProviderNameOASIS: OASISStorageProviderBase, IOASISNETProvider, IOA
         #endregion
     }
 }
-
-````
+```
