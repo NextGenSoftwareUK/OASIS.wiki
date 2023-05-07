@@ -4,10 +4,14 @@ public class ProviderNameOASIS: OASISStorageProviderBase, IOASISNETProvider, IOA
         private AvatarManager _avatarManager;
         private KeyManager _keyManager;
         private WalletManager _walletManager;
-
-        public ProviderNameOASIS(params)
-        {
         
+        //CustomParams needed for the provider such as host, connectionstring, network, etc. These are passed in by the OASISBootLoader and are defined in the OASISDNA.json file.
+        public ProviderNameOASIS(customParams)
+        {
+            this.ProviderName = "ProviderNameOASIS";
+            this.ProviderDescription = "ProviderName Provider";
+            this.ProviderType = new EnumValue<ProviderType>(API.Core.Enums.ProviderType.ProviderNameOASIS);
+            this.ProviderCategory = new EnumValue<ProviderCategory>(Core.Enums.ProviderCategory.StorageAndNetwork);
         }
 
         private AvatarManager AvatarManager
