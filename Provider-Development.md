@@ -7,4 +7,6 @@ For Blockchain providers you need to also implement the [IOASISBlockchainStorage
 
 For Database providers you need to also implement the [IOASISDBStorageProvider](https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK/blob/master/NextGenSoftware.OASIS.API.Core/Interfaces/Providers/IOASISDBStorageProvider.cs) interface.
 
+If your provider also provides local storage functionality then it needs to also implement the [IOASISLocalStorageProvider](https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK/blob/master/NextGenSoftware.OASIS.API.Core/Interfaces/Providers/IOASISLLocalStorageProvider.cs) interface.
+
 We highly recommend you start by taking a copy of the [OASIS Provider Template](https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK/wiki/OASIS-Provider-Template) and then edit to suit your needs...
