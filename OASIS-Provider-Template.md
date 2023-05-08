@@ -8,6 +8,9 @@ using NextGenSoftware.OASIS.API.Core.Enums;
 using NextGenSoftware.OASIS.API.Core.Helpers;
 using NextGenSoftware.OASIS.API.Core.Interfaces.STAR;
 
+// OASIS Provider Template that can be used to create new OASIS Providers.
+// Make sure you change all refrences to ProviderName to the name of your provider.
+// You may not need to implement all of the interfaces depending on what your provider is for. Simply comment out or remove interfaces not needed along with the method stubs below.
 namespace NextGenSoftware.OASIS.API.Providers.ProviderNameOASIS
 {
     public class ProviderNameOASIS : OASISStorageProviderBase, IOASISStorageProvider, IOASISNETProvider, IOASISBlockchainStorageProvider, IOASISSmartContractProvider, IOASISNFTProvider, IOASISSuperStar, IOASISLocalStorageProvider
