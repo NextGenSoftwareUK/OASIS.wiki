@@ -1,12 +1,11 @@
 
 # OASIS Dev Environment Setup Guide
 
-First things first, you need to get the OASIS Dev Environment setup on your machine by following the guide below:
+First things first, you need to get the [OASIS Dev Environment Setup](https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK/wiki/OASIS-Dev-Environment-Setup-Guide) on your machine.
 
-https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK/wiki/OASIS-Dev-Environment-Setup-Guide
 
 # Executing Tasks.
-First, please read the [Gitflow](https://www.atlassian.com/ru/git/tutorials/comparing-workflows/gitflow-workflow) instructions. In short, for each task, you need to create a new branch, from the master, and upon completion of the work, create a Pull Request (PR). Which will then be approved and merged back into Master as long as there are no conflicts. So it is important you merge master into your branch **BEFORE** you raise a PR to make sure there will be no conflicts, thank you.
+Next, please read the [Gitflow](https://www.atlassian.com/ru/git/tutorials/comparing-workflows/gitflow-workflow) instructions. In short, for each task, you need to create a new branch, from the master, and upon completion of the work, create a Pull Request (PR). Which will then be approved and merged back into Master as long as there are no conflicts. So it is important you merge master into your branch **BEFORE** you raise a PR to make sure there will be no conflicts, thank you.
 
 **IMPORTANT**: you should not make too many commits and make too few of them, you need a middle ground.
 
