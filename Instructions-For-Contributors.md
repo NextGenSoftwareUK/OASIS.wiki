@@ -5,13 +5,13 @@ First things first, you need to get the [OASIS Dev Environment Setup](https://gi
 
 
 # Executing Tasks.
-Next, please read the [Gitflow](https://www.atlassian.com/ru/git/tutorials/comparing-workflows/gitflow-workflow) instructions. In short, for each task, you need to create a new branch, from the master, and upon completion of the work, create a Pull Request (PR). Which will then be approved and merged back into Master as long as there are no conflicts. So it is important you merge master into your branch **BEFORE** you raise a PR to make sure there will be no conflicts, thank you.
+Next, please read the [Gitflow](https://www.atlassian.com/ru/git/tutorials/comparing-workflows/gitflow-workflow) instructions. In short, for each task, you need to create a new branch, from the development branch, and upon completion of the work, create a Pull Request (PR). Which will then be approved and merged back into development as long as there are no conflicts. Once the work has been tested and reviewed in development it will be merged into master. So it is important you merge development into your branch **BEFORE** you raise a PR to make sure there will be no conflicts, thank you.
 
 **IMPORTANT**: you should not make too many commits and make too few of them, you need a middle ground.
 
 # Daily Dev Procedure/Process
 
-* Please commit daily to your branch as well as pull latest and merge from master to make sure you are always up to date. This will make it easier and avoid conflicts when you merge your branch back into master once you have completed your current task.
+* Please commit daily to your branch as well as pull latest and merge from development to make sure you are always up to date. This will make it easier and avoid conflicts when you merge your branch back into development once you have completed your current task.
 
 * Also make sure you keep your tasks up to date in [height.app](https://height.app/invite/7kagBj6LW6mRWP).
 * Post your daily stand up to your teams discord channel (either [OASIS Web UI Dev](https://discord.gg/GKnr9rSQCp), [Our World Dev](https://discord.gg/Va4nAtx6ee), [One World Dev](https://discord.gg/p7PJNvFaSs) or [OASIS Backend Services Dev](https://discord.gg/RqCYxgcJV2)) on the [Our World Tribe Server](https://discord.gg/q9gMKU6) in the format:
