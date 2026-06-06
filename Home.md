@@ -12,6 +12,8 @@ Ready to be a hero?
 
 If the answer is YES, then please [proceed to here](https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK/wiki/So-You-Want-To-Get-Involved%3F-Ready-To-Be-A-Hero%3F)...
 
+Come say hi on our [Telegram](https://t.me/oasisweb4chat) or [Discord](https://discord.gg/q9gMKU6) — we would love to hear from you! 😊
+
 For our existing devs or for anyone interested, your best place to start is [Introduction To The WEB4 OASIS API](https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK/wiki/Introduction-to-the-WEB4-OASIS-API).
 
 If you wish to build an OASIS Provider then check out the [Provider Development](https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK/wiki/Provider-Development) section.
